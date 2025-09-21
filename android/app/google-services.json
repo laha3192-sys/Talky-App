@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "769787339779",
+    "project_id": "takly-a17a9",
+    "storage_bucket": "takly-a17a9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:769787339779:android:fdac79340575b5d0889a36",
+        "android_client_info": {
+          "package_name": "com.example.talky_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBC5GhKjBKXJEmdP5DOQRPO6iu0eylwraI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
